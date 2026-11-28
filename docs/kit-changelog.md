@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-11-28.1
+
+Market is the US only everywhere: setup question 3, check 7 and Appendix A said US, UK, Canada and Australia, which clashed with the DM rules (US only). Unclear location still counts as US.
+
 ## 2026-11-27.5
 
 Follower floor lowered from 2,000 to 1,000 at the owner's request (default 1,000 to 70,000; INFYUM team 1,000 to 150,000). The kit check's floor moves with it on purpose. Why: the search test showed about 3 more usable prospects per 100 results; the can-pay check (4.2 check 9) still guards affordability.

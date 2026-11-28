@@ -47,7 +47,7 @@ These are the rules the checklist did not have before.
 | Fit | Funnel, lead capture or booking gap; can pay $750 or more | Plan, scored 0 to 100 by the writer |
 | Fit score gate | Off by default, editable | Built in Phase 2 |
 | Exclusions | Private accounts, agencies and competitors, large brands, do-not-contact list, anyone already in the lead list | Plan, plus rules 1 to 3 above |
-| Market | English-speaking, ideally US, UK, Canada, Australia | Plan |
+| Market | US only. Unclear location counts as US; skip only a profile clearly in another country (was English-speaking US, UK, Canada, Australia until 2026-11-28, which clashed with the DM rules) | Owner, 28 Nov 2026 |
 | Not connected to INFYUM | No account with "infyum" in the prospect's followers or following (searched in both lists), and no team account in the "Followed by" line | Owner, 31 Oct 2026 |
 | Finding prospects | Apify only (required); Instagram in Chrome is for checking and warming up | Owner, 31 Oct 2026 |
 | Volume | No daily limits. The aim is 35 first messages a day per user, a target not a cap | Owner, 31 Oct 2026 |
