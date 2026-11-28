@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-11-28.1
+
+DM writing (section 7): the DM is built from up to four parts (their thing, what you noticed, the idea, the offer), each its own short paragraph, mixed so DMs stop repeating one shape. Opens "Hi [Name],", goes one level deeper to the pain that really costs the prospect, always ends on the offer said with confidence (no permission closes like "Shall I?"), plain repeatable INFYUM intro, and the five reference DMs rewritten to match. Why: first DMs were repeating one pattern; tested blind on 19 real leads in the DM-fix clone and approved by Sunil on 2026-11-28. Offer unchanged.
+
 ## 2026-11-27.5
 
 Follower floor lowered from 2,000 to 1,000 at the owner's request (default 1,000 to 70,000; INFYUM team 1,000 to 150,000). The kit check's floor moves with it on purpose. Why: the search test showed about 3 more usable prospects per 100 results; the can-pay check (4.2 check 9) still guards affordability.
