@@ -74,13 +74,13 @@ describe("kit names and values", () => {
     expect(used.filter((s) => !STAGES.includes(s))).toEqual([]);
   });
 
-  it("follower ranges stay inside 2,000 to 150,000 and the two defaults are present", () => {
+  it("follower ranges stay inside 1,000 to 150,000 and the two defaults are present", () => {
     const ranges = [...guide.matchAll(/(\d{1,3}(?:,\d{3})+) to (\d{1,3}(?:,\d{3})+)/g)].map((m) => [m[1], Number(m[1].replace(/,/g, "")), Number(m[2].replace(/,/g, ""))] as const);
     for (const [label, from, to] of ranges) {
-      expect(from, `range starting ${label} is below 2,000`).toBeGreaterThanOrEqual(2000);
+      expect(from, `range starting ${label} is below 1,000`).toBeGreaterThanOrEqual(1000);
       expect(to, `range starting ${label} is above 150,000`).toBeLessThanOrEqual(150000);
     }
-    expect(guide).toContain("2,000 to 70,000");
+    expect(guide).toContain("1,000 to 70,000");
     expect(guide).toContain("10,000 to 30,000");
   });
 
@@ -97,7 +97,7 @@ describe("kit names and values", () => {
 
 describe("kit agrees with the README and entry files", () => {
   it("README and guide give the same ranges and daily aim", () => {
-    for (const fact of ["2,000 to 70,000", "10,000 to 30,000", "150,000", "35 first messages a day"]) {
+    for (const fact of ["1,000 to 70,000", "10,000 to 30,000", "150,000", "35 first messages a day"]) {
       expect(readme, `README is missing: ${fact}`).toContain(fact);
     }
   });
