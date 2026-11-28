@@ -28,7 +28,7 @@ export function CampaignForm({ campaign, accounts, selected }: { campaign?: Camp
         <textarea id="audienceText" name="audienceText" rows={3} defaultValue={campaign?.audienceText} placeholder="US credit repair owners who run free consultations and post reels" className="input" /></div>
 
       <div className="grid gap-3 sm:grid-cols-3">
-        <div><label className="label" htmlFor="minFollowers">Minimum followers</label><input id="minFollowers" name="minFollowers" type="number" min={0} defaultValue={campaign?.minFollowers ?? 2000} className="input" /></div>
+        <div><label className="label" htmlFor="minFollowers">Minimum followers</label><input id="minFollowers" name="minFollowers" type="number" min={0} defaultValue={campaign?.minFollowers ?? 1000} className="input" /></div>
         <div><label className="label" htmlFor="maxFollowers">Maximum followers</label><input id="maxFollowers" name="maxFollowers" type="number" min={1} defaultValue={campaign?.maxFollowers ?? 150000} className="input" /></div>
         <div><label className="label" htmlFor="country">Country to reach</label><input id="country" name="country" defaultValue={campaign?.country ?? "United States"} className="input" /></div>
       </div>

@@ -81,7 +81,7 @@ async function runTerm(db: Db, client: ApifySearchClient, campaignId: number, pa
 function rejection(db: Db, c: Candidate): string | null {
   const filters = parseProspectFilters(getSetting(db, "prospect_filters"));
   // Search results often lack a follower count; the live check when qualifying covers it, so unknown is not a reason to drop.
-  const verdict = evaluateProspect({ handle: c.handle, followers: c.followers ?? filters.minFollowers, bio: c.bio, isPrivate: c.isPrivate, recentPosts: c.recentPosts }, filters);
+  const verdict = evaluateProspect({ handle: c.handle, followers: c.followers ?? filters.minFollowers, bio: c.bio, isPrivate: c.isPrivate, recentPosts: c.recentPosts, engagementPct: c.engagementPct }, filters);
   return verdict.ok ? null : verdict.reason;
 }
 
