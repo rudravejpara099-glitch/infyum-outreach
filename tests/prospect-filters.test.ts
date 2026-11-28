@@ -29,6 +29,7 @@ describe("prospect filters", () => {
     expect(evaluateProspect({ ...ok, bio: "Dog photographer" }, D)).toMatchObject({ ok: false, reason: "Bio does not match the niche keywords" });
     expect(evaluateProspect({ ...ok, bio: "Mindset mentor for women founders" }, D)).toEqual({ ok: true });
   });
+  it("defaults to the US market only, matching the Phase 1 kit", () => expect(D.markets).toEqual(["United States"]));
   it("falls back to defaults for missing or broken stored settings", () => {
     expect(parseProspectFilters(null)).toEqual(D);
     expect(parseProspectFilters("not json")).toEqual(D);
