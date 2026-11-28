@@ -18,12 +18,12 @@ export type ProspectFilters = {
 };
 
 export const DEFAULT_PROSPECT_FILTERS: ProspectFilters = {
-  minFollowers: 2_000,
-  maxFollowers: 70_000,
+  minFollowers: 1_000,
+  maxFollowers: 150_000,
   recentDays: 14,
-  minRecentPosts: 2,
+  minRecentPosts: 1,
   minEngagementPct: 0,
-  nicheKeywords: ["coach", "consultant", "credit", "tax", "funding", "bookkeeping"],
+  nicheKeywords: ["coach", "consultant", "mentor", "strategist", "advisor", "adviser", "specialist", "expert", "trainer", "educator", "practitioner", "credit", "tax", "funding", "bookkeeping"],
   excludeKeywords: ["agency", "marketing agency", "official page"],
   markets: ["United States", "United Kingdom", "Canada", "Australia"],
   fitThreshold: 0,

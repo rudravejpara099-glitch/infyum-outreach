@@ -6,15 +6,16 @@ const ok = { handle: "a", followers: 8000, bio: "Credit coach helping people", r
 describe("prospect filters", () => {
   it("passes a prospect that meets every rule", () => expect(evaluateProspect(ok, D)).toEqual({ ok: true }));
   it("checks followers both ways", () => {
-    expect(evaluateProspect({ ...ok, followers: 500 }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("min 2000") });
-    expect(evaluateProspect({ ...ok, followers: 90_000 }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("max 70000") });
+    expect(evaluateProspect({ ...ok, followers: 500 }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("min 1000") });
+    expect(evaluateProspect({ ...ok, followers: 200_000 }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("max 150000") });
   });
   it("skips private accounts and unknown follower counts", () => {
     expect(evaluateProspect({ ...ok, isPrivate: true }, D)).toMatchObject({ ok: false, reason: "Account is private" });
     expect(evaluateProspect({ ...ok, followers: null }, D)).toMatchObject({ ok: false });
   });
   it("checks recent activity only when it is known", () => {
-    expect(evaluateProspect({ ...ok, recentPosts: 1 }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("last 14 days") });
+    expect(evaluateProspect({ ...ok, recentPosts: 0 }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("last 14 days") });
+    expect(evaluateProspect({ ...ok, recentPosts: 1 }, D)).toEqual({ ok: true });
     expect(evaluateProspect({ ...ok, recentPosts: undefined }, D)).toEqual({ ok: true });
   });
   it("applies engagement and fit thresholds when switched on", () => {
@@ -26,6 +27,7 @@ describe("prospect filters", () => {
   it("excludes agencies and requires a niche match", () => {
     expect(evaluateProspect({ ...ok, bio: "Full service marketing agency" }, D)).toMatchObject({ ok: false, reason: expect.stringContaining("agency") });
     expect(evaluateProspect({ ...ok, bio: "Dog photographer" }, D)).toMatchObject({ ok: false, reason: "Bio does not match the niche keywords" });
+    expect(evaluateProspect({ ...ok, bio: "Mindset mentor for women founders" }, D)).toEqual({ ok: true });
   });
   it("falls back to defaults for missing or broken stored settings", () => {
     expect(parseProspectFilters(null)).toEqual(D);

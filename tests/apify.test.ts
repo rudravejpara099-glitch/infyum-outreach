@@ -49,6 +49,21 @@ describe("metered Apify search", () => {
     expect(toCandidate({ ownerUsername: "a_b" }, "x")?.followers).toBeNull();
     expect(toCandidate({ username: "bad handle!" }, "x")).toBeNull();
     expect(toCandidate({}, "x")).toBeNull();
+    expect(toCandidate({ username: "gone", error: "not_found", errorDescription: "Profile does not exist" }, "x")).toBeNull();
+    expect(toCandidate({ username: "kid", error: "Restricted profile", searchTerm: "x" }, "x")).toBeNull();
+  });
+
+  it("reads recent-post activity and engagement from the search results", () => {
+    const now = Date.parse("2026-11-27T12:00:00Z");
+    const day = (n: number) => new Date(now - n * 86_400_000).toISOString();
+    const item = { username: "a", followersCount: 1000, latestPosts: [
+      { timestamp: day(1), likesCount: 40, commentsCount: 10 },
+      { timestamp: day(5), likesCount: 30, commentsCount: 20 },
+      { timestamp: day(40), likesCount: -1 },
+    ] };
+    expect(toCandidate(item, "x", now)).toMatchObject({ recentPosts: 2, engagementPct: 5 });
+    expect(toCandidate({ username: "a", followersCount: 1000, latestPosts: [] }, "x", now)).not.toHaveProperty("recentPosts");
+    expect(toCandidate({ username: "a", latestPosts: [{ timestamp: day(1), likesCount: 9 }] }, "x", now)).not.toHaveProperty("engagementPct");
   });
 
   it("builds search terms from niches, skipping General", () => {

@@ -74,21 +74,42 @@ export class ApifyClient {
   }
 }
 
-export type Candidate = { handle: string; followers: number | null; niche: string; bio?: string; isPrivate?: boolean; recentPosts?: number | null };
+export type Candidate = { handle: string; followers: number | null; niche: string; bio?: string; isPrivate?: boolean; recentPosts?: number | null; engagementPct?: number | null };
+
+const RECENT_DAYS = 14;
+
+/** The search actor returns each account's latest posts. Count those inside the window and average their likes + comments per follower. Unknown when no posts came back. */
+function postActivity(latest: unknown, followers: number | null, now: number): { recentPosts?: number; engagementPct?: number } {
+  if (!Array.isArray(latest) || latest.length === 0) return {};
+  const posts = latest.map((p) => p as Record<string, unknown>);
+  const since = now - RECENT_DAYS * 86_400_000;
+  const recent = posts.filter((p) => typeof p.timestamp === "string" && Date.parse(p.timestamp) >= since);
+  const out: { recentPosts?: number; engagementPct?: number } = { recentPosts: recent.length };
+  const counted = posts.filter((p) => typeof p.likesCount === "number" && p.likesCount >= 0);
+  if (followers && counted.length > 0) {
+    const total = counted.reduce((sum, p) => sum + (p.likesCount as number) + (typeof p.commentsCount === "number" && p.commentsCount >= 0 ? p.commentsCount : 0), 0);
+    out.engagementPct = (total / counted.length / followers) * 100;
+  }
+  return out;
+}
 
 /** Different actor versions name fields differently, so accept the common spellings. */
-export function toCandidate(item: unknown, niche: string): Candidate | null {
+export function toCandidate(item: unknown, niche: string, now = Date.now()): Candidate | null {
   const r = item as Record<string, unknown>;
+  // The actor returns placeholders for missing or restricted profiles ({ username, error: "not_found" }): they are not leads.
+  if (r.error) return null;
   const raw = r.username ?? r.ownerUsername ?? r.handle;
   if (typeof raw !== "string" || !/^[A-Za-z0-9._]+$/.test(raw)) return null;
   const f = r.followersCount ?? r.followers_count ?? r.followers;
   const bio = r.biography ?? r.bio;
   const priv = r.private ?? r.isPrivate ?? r.is_private;
-  const posts = r.recentPostsCount ?? r.postsLast14Days;
+  const followers = typeof f === "number" ? f : null;
+  const activity = postActivity(r.latestPosts, followers, now);
   return {
-    handle: raw.toLowerCase(), followers: typeof f === "number" ? f : null, niche,
+    handle: raw.toLowerCase(), followers, niche,
     ...(typeof bio === "string" ? { bio } : {}),
     ...(typeof priv === "boolean" ? { isPrivate: priv } : {}),
-    ...(typeof posts === "number" ? { recentPosts: posts } : {}),
+    ...(activity.recentPosts !== undefined ? { recentPosts: activity.recentPosts } : {}),
+    ...(activity.engagementPct !== undefined ? { engagementPct: activity.engagementPct } : {}),
   };
 }
