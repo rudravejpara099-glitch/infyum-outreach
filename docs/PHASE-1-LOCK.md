@@ -40,8 +40,8 @@ These are the rules the checklist did not have before.
 
 | Filter | Locked value | Origin |
 | --- | --- | --- |
-| Followers | Hard range 2,000 to 70,000. Preferred 10,000 to 30,000, contacted first. Optional wider band up to 150,000 (setting, off) | Plan; preferred band and wider band from the team's outreach guide |
-| Recent activity | At least 2 posts in the last 14 days | Plan; applied only when the data is known |
+| Followers | Hard range 1,000 to 70,000 (the floor was 2,000 until 2026-11-27; the owner lowered it after the search test showed it adds about 3 usable prospects per 100 results). Preferred 10,000 to 30,000, contacted first. Optional wider band up to 150,000 (setting; on for the INFYUM team since 2026-11-27, after a search test showed it adds about 1.5 usable prospects per 100 results) | Plan; preferred band and wider band from the team's outreach guide |
+| Recent activity | At least 1 post in the last 14 days (loosened from 2 on 2026-11-27 after the search test) | Plan; applied only when the data is known |
 | Engagement | Off by default, editable | Plan; needs real data first |
 | Niche | Coaches and consultants selling programs online, matched by bio keywords | Plan |
 | Fit | Funnel, lead capture or booking gap; can pay $750 or more | Plan, scored 0 to 100 by the writer |
@@ -53,8 +53,8 @@ These are the rules the checklist did not have before.
 | Volume | No daily limits. The aim is 35 first messages a day per user, a target not a cap | Owner, 31 Oct 2026 |
 
 Open points:
-- The app's older default was 2,000 to 150,000 followers and a United States check. The plan says 2,000 to 70,000. The Settings default is now the plan's value.
-- The team's outreach guide prefers 10,000 to 30,000 followers and allows 80,000 to 150,000. The kit keeps 2,000 to 70,000 as the hard filter, uses 10,000 to 30,000 only to order the shortlist, and offers up to 150,000 as a setting. The owner decides whether to change the hard range.
+- The app's older default was 2,000 to 150,000 followers and a United States check. The plan said 2,000 to 70,000, with a wider band up to 150,000. Since 2026-11-27 the Settings default is 1,000 to 150,000, matching the INFYUM team.
+- The team's outreach guide prefers 10,000 to 30,000 followers and allows 80,000 to 150,000. The kit keeps 1,000 to 70,000 as the hard filter, uses 10,000 to 30,000 only to order the shortlist, and offers up to 150,000 as a setting. The owner decides whether to change the hard range.
 - The guide's comments like "Well explained" are generic openers; the kit still requires a named detail.
 
 ## Locked warm-up, comments and first DM (rewritten 29 Oct 2026: human, free-form, no approval)

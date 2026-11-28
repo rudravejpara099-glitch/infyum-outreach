@@ -2,6 +2,26 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-11-27.5
+
+Follower floor lowered from 2,000 to 1,000 at the owner's request (default 1,000 to 70,000; INFYUM team 1,000 to 150,000). The kit check's floor moves with it on purpose. Why: the search test showed about 3 more usable prospects per 100 results; the can-pay check (4.2 check 9) still guards affordability.
+
+## 2026-11-27.4
+
+Loosened qualification where the search test showed lost prospects without lowering the follower floor: wider band (up to 150,000) on for the INFYUM team, active = 1 post in 14 days (was 2), niche match accepts mentors, strategists, advisors and trainers who sell their expertise. Measured on 502 real results: best phrases go from about 20 to 25 usable per 100.
+
+## 2026-11-27.3
+
+4.1: ranked search phrases from a 28-phrase live test (yield ranged from about 1 in 3 usable to none at the same cost), several phrases per search, per-phrase yield tracking, and drop error results (missing or restricted profiles). Why: the phrase is the biggest lever on usable prospects per search.
+
+## 2026-11-27.2
+
+4.1: allow 20 to 60 results per phrase, mix broad and specific phrases, and set the expectation that about 1 in 6 to 8 results survive the screen. Why: live test of 133 results, 60-result runs cost the same per result and a broad phrase fails on max followers while a specific one fails on min followers.
+
+## 2026-11-27.1
+
+4.1 now screens Apify search results (followers, language, recent posts, private) before any Chrome visit, drops hashtag/popular-reels search and market words in phrases, and asks for many specific name-style phrases; 4.2 checks 3 and 4 point to that screen. Why: user search matches names only, and most results failed the filters one profile visit at a time.
+
 ## 2026-11-19.7
 
 DM is split into 3 to 4 short paragraphs, still one message
