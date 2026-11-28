@@ -25,7 +25,7 @@ export const DEFAULT_PROSPECT_FILTERS: ProspectFilters = {
   minEngagementPct: 0,
   nicheKeywords: ["coach", "consultant", "mentor", "strategist", "advisor", "adviser", "specialist", "expert", "trainer", "educator", "practitioner", "credit", "tax", "funding", "bookkeeping"],
   excludeKeywords: ["agency", "marketing agency", "official page"],
-  markets: ["United States", "United Kingdom", "Canada", "Australia"],
+  markets: ["United States"],
   fitThreshold: 0,
 };
 
