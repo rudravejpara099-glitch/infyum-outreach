@@ -2,9 +2,13 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-11-30.1
+
+First DM (4.4, plus the intro, hard rule 10 and the send step): the DM is built from up to four parts (something of theirs, what you noticed, the idea, the offer). Each part is sent as its own message bubble, 1 to 4 bubbles that together count as one first message (it was one message split into paragraphs), and the mix of parts varies so DMs stop sharing one shape. Opens with "Hi [first name],", goes one level deeper to the pain that really costs the prospect, always ends on the offer said with confidence (no permission closes like "Shall I?"), uses a plain repeatable INFYUM intro, and the five reference DMs match. Why: first DMs kept repeating one pattern. Tested blind on 19 real leads in the DM-fix clone; Sunil approved it on 2026-11-28. Offer unchanged. Merged on top of the US-only change (2026-11-28.1).
+
 ## 2026-11-28.1
 
-DM writing (section 7): the DM is built from up to four parts (their thing, what you noticed, the idea, the offer), each its own short paragraph, mixed so DMs stop repeating one shape. Opens "Hi [Name],", goes one level deeper to the pain that really costs the prospect, always ends on the offer said with confidence (no permission closes like "Shall I?"), plain repeatable INFYUM intro, and the five reference DMs rewritten to match. Why: first DMs were repeating one pattern; tested blind on 19 real leads in the DM-fix clone and approved by Sunil on 2026-11-28. Offer unchanged.
+Market is the US only everywhere: setup question 3, check 7 and Appendix A said US, UK, Canada and Australia, which clashed with the DM rules (US only). Unclear location still counts as US.
 
 ## 2026-11-27.5
 

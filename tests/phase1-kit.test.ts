@@ -84,6 +84,13 @@ describe("kit names and values", () => {
     expect(guide).toContain("10,000 to 30,000");
   });
 
+  it("the market is the US only, in every section and the README", () => {
+    for (const [name, text] of [["guide", guide], ["README", readme]]) {
+      expect(text, `${name} names a non-US market`).not.toMatch(/\b(UK|United Kingdom|Canada|Australia)\b|English-speaking markets/);
+    }
+    expect(guide).toContain("We only message US-based coaches and consultants.");
+  });
+
   it("the daily aim is 35 everywhere it is stated", () => {
     const aims = [...guide.matchAll(/\b(\d+) (?:first messages )?a day\b/g)].map((m) => m[1]);
     expect(aims.length).toBeGreaterThan(0);
