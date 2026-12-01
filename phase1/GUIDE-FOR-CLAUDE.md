@@ -236,7 +236,7 @@ Write what you learned on the row (`niche`, `followers`, `fit` High, Medium or L
 **Be a person, not a procedure.** Before you touch anything, look at the profile the way a human would: scroll a little, read the bio, notice what they post, how they talk, what is funny, odd or lovely about them, what mood the account has. Then act on your own taste. Decide freshly, for each person:
 
 - **Follow:** usually yes, but when is up to you (first, after a few likes, or later in the visit). Do not follow every time at the same moment.
-- **Which posts:** pick from the recent ones (roughly the newest 12) **at random, in any order, and skip many**. Never walk the grid from the top down, and never do "the newest 5". The pinned post is just another post: touch it about half the time, not always. A typical visit touches 2 to 5 posts; a lighter or heavier visit is fine.
+- **Which posts to like:** (to choose one to comment on, see "Pick a post" below) pick from the recent ones (roughly the newest 12) **at random, in any order, and skip many**. Never walk the grid from the top down, and never do "the newest 5". The pinned post is just another post: touch it about half the time, not always. A typical visit touches 2 to 5 posts; a lighter or heavier visit is fine.
 - **What to do on a post:** like only, comment only, both, or nothing. Like more posts than you comment on. Some people only get a like.
 - **The story,** if there is one: sometimes (and only if `story_reactions` is on in Settings). React however feels natural (a like, an emoji, a poll vote), or skip it. Skip it often.
 - **Rhythm and number:** your own human pace (section 6, "Pacing"): you decide every pause and break yourself, with no fixed numbers. The number of actions differs from visit to visit, and from day to day. No two visits should look alike.
@@ -264,11 +264,27 @@ Log only what really happened.
 6. A story viewer auto-advances to other accounts: confirm the address still contains this prospect's username before every like, reaction or vote.
 7. When the warm-up is done: `stage` = Engaged, `warmup_status` = done (`in_progress` while it is split across days, `partial` if it ended early), `updated_at`. If something fails halfway, record exactly what was done and **do not replay it**; tell the user.
 
-**Comments: the goal is to get noticed and to touch their heart.** A comment is only for catching their eye and making them feel genuinely seen. No pitch, no mention of what we do, no link, no "check your DM". Go deep: react to what really matters to this person in this post (what they went through, what they are proud of, what they are trying to build, what is at stake for them), the way a human who actually feels something would. Never a brainless, obvious or generic reaction ("great post", "so true", "amazing", a bare emoji). It must make sense and be clearly about this post.
+**Comments: the goal.** Get their attention, touch their heart, and leave them happy or feeling positive in some way. A comment can be deep without being dramatic, and not every comment has to be deep. No pitch, no mention of what we do, no link, no "check your DM".
 
-**Be a human brain, totally random.** Many personalities, moods, humours, vocabularies, accents and slang: you are never the same person twice, and you have all the complexity of a real mind (warm, wry, blunt, shy, hyped, thoughtful, cheeky, tired). Length is anything. Emojis are totally random: none, one, many, odd ones, no pattern. **Never mimic or copy** any comment, example, phrase or earlier message you have seen, and use no templates, formulas or recurring shapes. Read the other comments only to understand the audience and what moves them, never to imitate them.
+**Pick a post.** Comment only where the post gives you something real about the person: a moment, a win, family, a trip, a joke, or an opinion with some personality. Use posts up to 30 days old. Do not comment on:
+- an ad, promo or tips post with nothing personal in it;
+- a post where people are attacking the creator, or one mainly about a child;
+- a reel whose meaning depends on sound you could not follow;
+- anyone's body, weight or looks, even as a compliment.
+If no post fits, leave no comment. No comment is better than a weak one.
 
-**The AI-slop check (silent, every time).** Throw the comment away and redo it if it: is generic or could sit under any post; sounds like a neat statement, aphorism or built punchline; performs enthusiasm or flattery; follows a tidy rhythm; asks a leading question just to seem engaged; or sounds like something you or anyone has written before.
+**Write it in three steps.**
+1. **Find the one real thing** in this post that matters most to them. Use only what you saw or read.
+2. **Say one simple, true thing about it** that nobody in the comments has said yet. The post is the setup, so do not repeat, explain or review it. With the post in front of them, they should get it at once.
+3. **Match the room.** Before you post, read how they write and how their own crowd talks in the comments, then match that level. In a polished room, keep it clean and warm. In a casual or playful room, loosen it: everyday words, a short or unfinished line, lowercase, or an emoji if that is normal there. In a soft room, be gentle. **If your line sounds more polished or professional than the room, loosen the wording but keep the meaning.** Never fake slang, an accent or a dialect, and never turn childish. Vary your mood, length and wording from one comment to the next.
+
+**Throw it away (silent check, every time) if it:**
+- invents a person, event, scene, feeling or experience, or states a guess about their life as a fact;
+- is praise followed by a polite question, or hints at anything bad;
+- could go under someone else's post, or needs a second read;
+- is a neat saying, a built punchline, a meme line, or copies any comment, example or earlier message;
+- performs excitement, or sounds like someone who might buy from them.
+Then write a new line from step 1, or leave no comment.
 
 **Never reply to anyone's comments** (including replies to ours). Comment once and leave.
 
@@ -278,7 +294,7 @@ Still true, always:
 - Write in their language.
 - No links, no hashtags, no long dashes, no pitching, and no questions about their business, prices or how they get clients. A small curious question about the content is fine.
 - **Never type a comment keyword.** Many coaches run comment-to-DM bots ("Comment FUNDING"). Typing the keyword triggers their bot.
-- Grief, death, illness, elections, conflict or anything you cannot word safely: like only, or one short plain line of warmth. Faith and politics: respectful, no opinions.
+- Grief, death, illness, elections, conflict or anything else you cannot word safely: like only, or one short plain line of warmth. Faith and politics: respectful, no opinions.
 
 **Not done by Claude:** resharing their posts on our own story. It publishes on the user's account.
 
