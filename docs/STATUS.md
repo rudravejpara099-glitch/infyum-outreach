@@ -20,7 +20,7 @@ Last verified: 2026-11-16, on `main` after the safeguards change.
 | `npm run build` | passes (with `SESSION_SECRET` set, as CI does) |
 
 ## The two products
-- **Phase 1 kit** (`phase1/`): a prompt that a user's own Claude runs through their own Chrome. It finds prospects (Apify), qualifies them, warms them up, sends **one first message**, and stops. Leads live in a Google Sheet. Scope is final: the system **stops after the first DM** (decided 2026-10-29). No daily caps; the aim is 35 first messages a day.
+- **Phase 1 kit** (`phase1/`): a prompt that a user's own Claude runs through their own Chrome. It finds prospects (Apify), qualifies them, warms them up, sends **one first message**, and stops. Leads live in a Google Sheet. Scope is final: the system **stops after the first DM** (decided 2026-10-29). No daily caps; the aim is 35 first messages a day. **Comments are paused** (2026-12-01): the warm-up is follows, likes and story reactions.
 - **Phase 2 app** (`app/`, `lib/`, `worker/`, `extension/`, `companion/`): a Next.js web app that automates the same process on the user's own computer. **Paused.** Its slab-by-slab status is in `docs/BUILD-SLABS.md`.
 
 ## Known gaps

@@ -38,7 +38,7 @@ completely and follow it exactly. I am a user, not a developer: ignore app/, lib
 | Tell it **how many profiles** (for example "do 7 profiles") | Finds them, checks each one against your rules itself, warms them up, then writes a fresh first message for each. No list to approve. |
 | Say **"schedule"** when you're happy | Sets up Claude's **scheduled tasks** so it keeps finding and messaging new prospects every day |
 
-It is a few minutes the first time. **Claude starts with a short client interview, once** (your niche, who you want to reach, the problem you solve, who to skip, how many profiles, and whether to do the full run or only part). After that you just talk to it, and it only comes back to you for anything unexpected. It never asks about a like, a comment or a message: it writes and sends those itself.
+It is a few minutes the first time. **Claude starts with a short client interview, once** (your niche, who you want to reach, the problem you solve, who to skip, how many profiles, and whether to do the full run or only part). After that you just talk to it, and it only comes back to you for anything unexpected. It never asks about a like or a message: it does those itself. Comments are paused.
 
 ---
 
@@ -47,7 +47,7 @@ It is a few minutes the first time. **Claude starts with a short client intervie
 | You say | Claude does |
 |---|---|
 | **"Find 10 prospects"** | Searches, checks each one against your rules, shows a short list with a reason for each |
-| **"Start" / "Do 7 profiles"** | Finds prospects, checks them itself, and warms each one up without asking: follows them, then likes and comments on a random handful of their recent posts (some skipped, any order), and sometimes reacts to a story. Comments are in a voice that fits the person and the post. Then it writes their first message and sends it. That person is then **yours**: Claude never touches them again. |
+| **"Start" / "Do 7 profiles"** | Finds prospects, checks them itself, and warms each one up without asking: follows them, then likes a random handful of their recent posts (some skipped, any order), and sometimes reacts to a story. Comments are paused. Then it writes their first message and sends it. That person is then **yours**: Claude never touches them again. |
 | **"Schedule"** | Creates a daily schedule in Claude's scheduled tasks. It runs the same loop on its own: finds, warms up and messages new prospects. |
 | **"Status"** / **"Stop"** | Shows today's counts and where everyone stands (Found, Qualified, Engaged, DM sent) / stops immediately |
 
@@ -59,7 +59,7 @@ Claude follows the rules we learned by running 17 real prospects by hand:
 
 - **Who it picks:** public accounts, 1,000 to 70,000 followers (accounts with 10,000 to 30,000 come first on your list, because they answer more; you can widen the limit to 150,000), posting in the last 14 days, coaches, consultants, mentors and strategists selling programs online, based in the US. Never agencies, big brands, competitors, private accounts, or anyone you've told it to skip.
 - **Who it skips:** anyone whose DMs are closed, anyone connected to your team, anyone already messaged by you or a teammate.
-- **Warm-up:** like a person browsing, not a script. Claude follows, then likes and comments on a random few of their recent posts (skipping many, in any order), and sometimes reacts to a story. Comments are written in a voice that fits the person and the post, with humour when it fits, never generic, never repeated, in the prospect's language. It never types a coach's comment-to-DM keyword and never replies to a story with text.
+- **Warm-up:** like a person browsing, not a script. Claude follows, then likes a random few of their recent posts (skipping many, in any order), and sometimes reacts to a story. Comments are paused, so it posts none. It never types a coach's comment-to-DM keyword and never replies to a story with text.
 - **First message:** written fresh for every person, in a voice that fits them. No template and no fixed shape: one to three messages in whatever order and length fits. Claude reads their profile and bio link, then opens from something genuine it likes about them or a real pain point it can see, says who you are, and usually ends with a question that fits their business. It learns from past messages and replies in the team Sheet without copying them. Friendly and non-pushy, no invented results or numbers, no guessed names, no links except the ones you set. A free sample design is offered only if you turn that on (off by default).
 - **Aim:** 35 first messages a day per person. It is a target, not a cap.
 - **Who it skips, also:** anyone with INFYUM in their followers or following.
@@ -77,7 +77,7 @@ It's all written out in [`phase1/GUIDE-FOR-CLAUDE.md`](phase1/GUIDE-FOR-CLAUDE.m
 
 ## Worth knowing
 
-Liking, commenting, following, reacting and messaging automatically can go against Instagram's rules, and Instagram can limit an account that behaves unusually. The kit runs with no caps, human-paced by Claude's own judgment, so that risk is real. That is why we recommend a spare account. You decide what to use it on.
+Liking, following, reacting and messaging automatically can go against Instagram's rules, and Instagram can limit an account that behaves unusually. The kit runs with no caps, human-paced by Claude's own judgment, so that risk is real. That is why we recommend a spare account. You decide what to use it on.
 
 ## Questions
 
@@ -96,7 +96,7 @@ Liking, commenting, following, reacting and messaging automatically can go again
 | Path | What it is |
 |---|---|
 | [`phase1/`](phase1/) | **The kit above.** One file: the guide your Claude follows, including the INFYUM team preset. |
-| [`docs/PHASE-1-LOCK.md`](docs/PHASE-1-LOCK.md) | The locked rules from the hand runs and the team's outreach guide: filters, warm-up, comment rules, first message, lead columns. |
+| [`docs/PHASE-1-LOCK.md`](docs/PHASE-1-LOCK.md) | The locked rules from the hand runs and the team's outreach guide: filters, warm-up, comments (paused), first message, lead columns. |
 | [`docs/APP-SETUP.md`](docs/APP-SETUP.md) | Phase 2: the web app that automates the same process, for people running it on their own computer. |
 | [`docs/BUILD-PLAN-AUDIT.md`](docs/BUILD-PLAN-AUDIT.md) | How far the Phase 2 app is from the build plan. |
 | `app/`, `lib/`, `worker/`, `components/`, `tests/` | The Phase 2 web app (Next.js, TypeScript, SQLite) and its tests. |

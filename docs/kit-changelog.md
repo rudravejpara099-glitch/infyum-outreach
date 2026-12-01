@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-01.1
+
+Comments are paused (owner's decision): in one small blind test, a Claude judge picked out all 13 of our drafts. Setup, warm-up, logging, Chrome steps, pacing and the report no longer include posting comments, and setup answers, Settings or a saved schedule cannot turn them back on. If no post fits, likes are skipped too, and sensitive posts get a like only when it is clearly kind. Follows, story reactions and the DM rules and offers are unchanged.
+
 ## 2026-11-30.1
 
 First DM (4.4, plus the intro, hard rule 10 and the send step): the DM is built from up to four parts (something of theirs, what you noticed, the idea, the offer). Each part is sent as its own message bubble, 1 to 4 bubbles that together count as one first message (it was one message split into paragraphs), and the mix of parts varies so DMs stop sharing one shape. Opens with "Hi [first name],", goes one level deeper to the pain that really costs the prospect, always ends on the offer said with confidence (no permission closes like "Shall I?"), uses a plain repeatable INFYUM intro, and the five reference DMs match. Why: first DMs kept repeating one pattern. Tested blind on 19 real leads in the DM-fix clone; Sunil approved it on 2026-11-28. Offer unchanged. Merged on top of the US-only change (2026-11-28.1).
