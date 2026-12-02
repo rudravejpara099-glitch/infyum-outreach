@@ -30,7 +30,7 @@ These are the rules the checklist did not have before.
 4. **Never type a comment keyword.** Many coaches run comment-to-DM bots ("Comment FUNDING"). Typing the keyword triggers their bot. Comment about the post instead.
 5. **Comment in their language.** Russian, Spanish and French accounts got comments in their own language.
 6. **Look at the post, not just the caption.** The picture, reel or carousel decides the comment. Caption-only comments came out generic.
-7. **Comments fit the room and are not a quota (updated 1 Dec 2026, decision 0006).** Some posts get a comment, some only a like. If nothing fits, leave no comment. On faith, politics, grief and sad posts: a like, or one plain line of warmth, and no joke.
+7. **Comments fit the room and are not a quota (updated 1 Dec 2026, decision 0006).** Every post Claude opens gets a comment (updated 2 Dec 2026). It does not open posts where people attack the creator or that are mainly about a child. On faith, politics, grief and sad posts: one plain line of warmth, and no joke.
 8. **Never repeat a comment.** No generic openers (Love this, Great, Nice), no repeated wording across a prospect's posts, and every comment is logged.
 9. **One real detail goes in the DM.** From their bio link (a Linktree, a form or a landing page) or their posts. Never "I reviewed your link". The link is now read first and summed up in a one line funnel note.
 10. **Check the chat before the first DM.** If our name or link is already in it, do not send.
@@ -61,7 +61,7 @@ Open points:
 
 The earlier fixed sequence (follow, pinned post, story, newest 5 posts), the 3 to 8 word comment rule and the three-message first DM with worked examples and a hook formula are retired. They produced a recognisable pattern. The Phase 1 guide (`phase1/GUIDE-FOR-CLAUDE.md`, sections 4.3 and 4.4) describes goals and hard limits only; Claude chooses everything else per person, and nothing is shown to the user for approval except the prospect shortlist.
 
-**Warm-up.** Claude looks at the profile like a person, then decides freshly: whether and when to follow; which posts to touch (random picks from roughly the newest 12, any order, many skipped, the pinned post optional); like only, comment only, both or nothing per post (more likes than comments); the story sometimes (like, emoji or poll vote, never a text reply); uneven pauses; the number of actions varies from visit to visit and day to day, and a visit may be split across the day. Daily limits per action type still apply; if room is short it does less, never more.
+**Warm-up.** Claude looks at the profile like a person, then decides freshly: whether and when to follow; which posts to touch (random picks from roughly the newest 12, any order, many skipped, the pinned post optional); every post it opens gets a comment, with or without a like; the story sometimes (like, emoji or poll vote, never a text reply); uneven pauses; the number of actions varies from visit to visit and day to day, and a visit may be split across the day. Daily limits per action type still apply; if room is short it does less, never more.
 
 **Comments (rewritten 1 Dec 2026, decision 0006).** The rules are in section 4.3 of the guide: one real thing from the post, one simple true line, matched to how people talk there. Claude posts comments without asking and logs the exact text in the Activity Log first.
 
@@ -89,7 +89,7 @@ What each item needs, and who can do it.
 
 | Item | Status | Who |
 | --- | --- | --- |
-| Repo | Done: `rudravejpara099-glitch/infyum-outreach` | Done |
+| Repo | Done: `rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments` (copy of `infyum-outreach` main 6874f93, 2 Dec 2026) | Done |
 | Apify token | Needed. The app is built and off until a monthly dollar cap is set | Owner pastes it in Settings |
 | Anthropic API key | Needed for metered Claude writing. Today the local writer is used and costs nothing | Owner |
 | Google service account and Sheet | Needed for the Sheet sync | Owner creates the account and shares the Sheet |

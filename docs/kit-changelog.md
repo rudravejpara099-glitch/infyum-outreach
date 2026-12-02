@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-02.1
+
+Comments (4.3): every post Claude opens gets a comment (owner, 2 Dec 2026: every post is worth commenting). Replaces 'no comment is better than a weak one': ads and tips posts are commented on through their opinion, words or style; posts where people attack the creator or mainly about a child are not opened; sensitive posts get one plain line of warmth. Links now point to the copy repo infyum-outreach-2026-12-02-updated-comments. Sunil approved the comments on 2026-12-02.
+
 ## 2026-12-01.1
 
 Comments rewritten in 4.3 (decision 0006): get attention, touch their heart and leave them happy; find one real thing in the post, say one simple true thing about it, and match the room (loosen the wording, not the meaning, when a line is more professional than the room). Nothing invented, no comment if nothing fits. Replaces the random-personality rules. The DM section is unchanged.

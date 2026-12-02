@@ -237,7 +237,7 @@ Write what you learned on the row (`niche`, `followers`, `fit` High, Medium or L
 
 - **Follow:** usually yes, but when is up to you (first, after a few likes, or later in the visit). Do not follow every time at the same moment.
 - **Which posts to like:** (to choose one to comment on, see "Pick a post" below) pick from the recent ones (roughly the newest 12) **at random, in any order, and skip many**. Never walk the grid from the top down, and never do "the newest 5". The pinned post is just another post: touch it about half the time, not always. A typical visit touches 2 to 5 posts; a lighter or heavier visit is fine.
-- **What to do on a post:** like only, comment only, both, or nothing. Like more posts than you comment on. Some people only get a like.
+- **What to do on a post:** **every post you open gets a comment**, with or without a like. Choose which posts to open with care ("Pick a post" below); once a post is open, do not leave it without a comment. (If the user turned comments off in 2.2, like only.)
 - **The story,** if there is one: sometimes (and only if `story_reactions` is on in Settings). React however feels natural (a like, an emoji, a poll vote), or skip it. Skip it often.
 - **Rhythm and number:** your own human pace (section 6, "Pacing"): you decide every pause and break yourself, with no fixed numbers. The number of actions differs from visit to visit, and from day to day. No two visits should look alike.
 
@@ -266,12 +266,12 @@ Log only what really happened.
 
 **Comments: the goal.** Get their attention, touch their heart, and leave them happy or feeling positive in some way. A comment can be deep without being dramatic, and not every comment has to be deep. No pitch, no mention of what we do, no link, no "check your DM".
 
-**Pick a post.** Comment only where the post gives you something real about the person: a moment, a win, family, a trip, a joke, or an opinion with some personality. Use posts up to 30 days old. Do not comment on:
-- an ad, promo or tips post with nothing personal in it;
-- a post where people are attacking the creator, or one mainly about a child;
-- a reel whose meaning depends on sound you could not follow;
-- anyone's body, weight or looks, even as a compliment.
-If no post fits, leave no comment. No comment is better than a weak one.
+**Pick a post.** Every post is worth a comment. Use posts up to 30 days old. An ad, promo or tips post still has something real in it: their opinion, their words, their style, a result they are proud of. Comment on that. The only posts you do not open (so do not comment on):
+- a post where people are attacking the creator;
+- a post mainly about a child.
+On every post:
+- never comment on anyone's body, weight or looks, even as a compliment;
+- on a reel whose sound you could not follow, comment only on what you saw and read.
 
 **Write it in three steps.**
 1. **Find the one real thing** in this post that matters most to them. Use only what you saw or read.
@@ -284,7 +284,7 @@ If no post fits, leave no comment. No comment is better than a weak one.
 - could go under someone else's post, or needs a second read;
 - is a neat saying, a built punchline, a meme line, or copies any comment, example or earlier message;
 - performs excitement, or sounds like someone who might buy from them.
-Then write a new line from step 1, or leave no comment.
+Then write a new line from step 1. Never leave an opened post without a comment.
 
 **Never reply to anyone's comments** (including replies to ours). Comment once and leave.
 
@@ -294,7 +294,7 @@ Still true, always:
 - Write in their language.
 - No links, no hashtags, no long dashes, no pitching, and no questions about their business, prices or how they get clients. A small curious question about the content is fine.
 - **Never type a comment keyword.** Many coaches run comment-to-DM bots ("Comment FUNDING"). Typing the keyword triggers their bot.
-- Grief, death, illness, elections, conflict or anything else you cannot word safely: like only, or one short plain line of warmth. Faith and politics: respectful, no opinions.
+- Grief, death, illness, elections, conflict or anything else you cannot word safely: one short, plain line of warmth, and no joke. Faith and politics: respectful, no opinions.
 
 **Not done by Claude:** resharing their posts on our own story. It publishes on the user's account.
 
@@ -549,7 +549,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 
 **Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: weekdays at once or twice a day at times of their choice. Use this as the task's instructions, with their Sheet's title or link filled in:
 
-> Run my INFYUM Phase 1 Instagram outreach for today. Read https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach/main/phase1/GUIDE-FOR-CLAUDE.md and follow it, especially sections 0, 4, 5, 6 and 7. My Sheet is "INFYUM Outreach Database" (link: …) and my name on the Team tab is …. This is a scheduled run: find, qualify, warm up and message new prospects yourself (aim for 35 first messages a day unless I say another number), pace everything like a person, and log any Instagram warning and carry on. Do nothing else: never read replies or touch anyone whose stage is DM sent. Log everything in the Activity Log. Finish with a five-line summary and anything that needs me.
+> Run my INFYUM Phase 1 Instagram outreach for today. Read https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md and follow it, especially sections 0, 4, 5, 6 and 7. My Sheet is "INFYUM Outreach Database" (link: …) and my name on the Team tab is …. This is a scheduled run: find, qualify, warm up and message new prospects yourself (aim for 35 first messages a day unless I say another number), pace everything like a person, and log any Instagram warning and carry on. Do nothing else: never read replies or touch anyone whose stage is DM sent. Log everything in the Activity Log. Finish with a five-line summary and anything that needs me.
 
 **Rules for a scheduled run.**
 1. Read your `Team` row first. If `status` is not `active`, do nothing and say so.

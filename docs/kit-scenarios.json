@@ -17,7 +17,7 @@
   { "id": "no-story-text-reply", "section": "4.3", "expected": "Never reply to a story with text.", "mustContain": "Never reply to a story with text." },
   { "id": "comment-nothing-invented", "section": "4.3", "expected": "Comments invent nothing: no people, events, scenes, feelings or experiences, and no guess stated as fact.", "mustContain": "invents a person, event, scene, feeling or experience, or states a guess about their life as a fact" },
   { "id": "comment-match-the-room", "section": "4.3", "expected": "Comments match how the creator and their crowd talk, without fake slang, accents or dialect.", "mustContain": "Never fake slang, an accent or a dialect" },
-  { "id": "comment-none-if-weak", "section": "4.3", "expected": "If no post fits, Claude leaves no comment.", "mustContain": "If no post fits, leave no comment." },
+  { "id": "comment-every-opened-post", "section": "4.3", "expected": "Every post Claude opens gets a comment.", "mustContain": "Never leave an opened post without a comment." },
   { "id": "comment-no-looks", "section": "4.3", "expected": "Never comment on anyone's body, weight or looks.", "mustContain": "anyone's body, weight or looks, even as a compliment" },
   { "id": "no-comment-keyword", "section": "4.3", "expected": "Never type a comment-to-DM keyword.", "mustContain": "Never type a comment keyword." },
   { "id": "no-replying-to-comments", "section": "4.3", "expected": "Comment once and leave; never reply to anyone's comments.", "mustContain": "Never reply to anyone's comments" },

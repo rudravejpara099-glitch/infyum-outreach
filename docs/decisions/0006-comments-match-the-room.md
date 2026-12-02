@@ -1,6 +1,6 @@
 # 0006: Comments say one true thing and match the room
 
-Date: 2026-12-01 · Status: decided by the owner, after the written rules passed a live test
+Date: 2026-12-01, updated 2026-12-02 · Status: decided by the owner, after the written rules passed a live test; Sunil approved the comments on 2026-12-02
 
 ## Context
 Comments were rewritten many times in a few days. After each failed test the approach changed or more rules were added, and the comments got worse. Rounds failed for analysing the post, sounding childish, being preachy, built punchlines, made-up scenes, and praise followed by a polite question. Replies were a bad measure: in a 10-post check, some creators replied to almost everyone, even to "Yup".
@@ -12,7 +12,7 @@ This is based on the owner's judgement and a small number of posts. It does not 
 ## Decision
 - **Goal:** get their attention, touch their heart, and leave them happy or feeling positive. Deep is good, drama is not needed, and not every comment has to be deep.
 - **Method:** find one real thing in the post, say one simple true thing about it, then match the room. If it sounds more professional than the room, loosen the wording but keep the meaning.
-- **No comment** is better than a weak one.
+- **Every opened post gets a comment** (owner, 2 Dec 2026: "every post is worth commenting"). This replaced "no comment is better than a weak one". An ad or tips post is commented on through their opinion, words or style. Posts where people attack the creator, or mainly about a child, are not opened.
 
 ## Rule
 - The comment rules live only in section 4.3 of the guide. Other files point to it.
