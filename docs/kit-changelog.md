@@ -2,6 +2,14 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-02.1
+
+Comments (4.3): every post Claude opens gets a comment (owner, 2 Dec 2026: every post is worth commenting). Replaces 'no comment is better than a weak one': ads and tips posts are commented on through their opinion, words or style. Only two exceptions get a like at most: posts where people attack the creator, and posts mainly about a child. Sensitive posts get one plain line of warmth. Links now point to the copy repo infyum-outreach-2026-12-02-updated-comments. Sunil approved the comments on 2026-12-02.
+
+## 2026-12-01.1
+
+Comments rewritten in 4.3 (decision 0006): get attention, touch their heart and leave them happy; find one real thing in the post, say one simple true thing about it, and match the room (loosen the wording, not the meaning, when a line is more professional than the room). Nothing invented, no comment if nothing fits. Replaces the random-personality rules. The DM section is unchanged.
+
 ## 2026-11-30.1
 
 First DM (4.4, plus the intro, hard rule 10 and the send step): the DM is built from up to four parts (something of theirs, what you noticed, the idea, the offer). Each part is sent as its own message bubble, 1 to 4 bubbles that together count as one first message (it was one message split into paragraphs), and the mix of parts varies so DMs stop sharing one shape. Opens with "Hi [first name],", goes one level deeper to the pain that really costs the prospect, always ends on the offer said with confidence (no permission closes like "Shall I?"), uses a plain repeatable INFYUM intro, and the five reference DMs match. Why: first DMs kept repeating one pattern. Tested blind on 19 real leads in the DM-fix clone; Sunil approved it on 2026-11-28. Offer unchanged. Merged on top of the US-only change (2026-11-28.1).

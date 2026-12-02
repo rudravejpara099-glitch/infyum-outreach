@@ -11,7 +11,7 @@ const root = process.cwd();
 const read = (p: string) => readFileSync(path.join(root, p), "utf8");
 
 const GUIDE_PATH = "phase1/GUIDE-FOR-CLAUDE.md";
-const RAW_URL = "https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach/main/phase1/GUIDE-FOR-CLAUDE.md";
+const RAW_URL = "https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md";
 const STAGES = ["Found", "Qualified", "Engaged", "DM sent", "Skipped"];
 
 const guide = read(GUIDE_PATH);
