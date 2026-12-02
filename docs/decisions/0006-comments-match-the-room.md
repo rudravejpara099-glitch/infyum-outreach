@@ -12,7 +12,7 @@ This is based on the owner's judgement and a small number of posts. It does not 
 ## Decision
 - **Goal:** get their attention, touch their heart, and leave them happy or feeling positive. Deep is good, drama is not needed, and not every comment has to be deep.
 - **Method:** find one real thing in the post, say one simple true thing about it, then match the room. If it sounds more professional than the room, loosen the wording but keep the meaning.
-- **Every opened post gets a comment** (owner, 2 Dec 2026: "every post is worth commenting"). This replaced "no comment is better than a weak one". An ad or tips post is commented on through their opinion, words or style. Posts where people attack the creator, or mainly about a child, are not opened.
+- **Every opened post gets a comment** (owner, 2 Dec 2026: "every post is worth commenting"). This replaced "no comment is better than a weak one". An ad or tips post is commented on through their opinion, words or style. The only exceptions are posts where people attack the creator or that are mainly about a child: a like at most.
 
 ## Rule
 - The comment rules live only in section 4.3 of the guide. Other files point to it.

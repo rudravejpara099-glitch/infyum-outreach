@@ -30,7 +30,7 @@ These are the rules the checklist did not have before.
 4. **Never type a comment keyword.** Many coaches run comment-to-DM bots ("Comment FUNDING"). Typing the keyword triggers their bot. Comment about the post instead.
 5. **Comment in their language.** Russian, Spanish and French accounts got comments in their own language.
 6. **Look at the post, not just the caption.** The picture, reel or carousel decides the comment. Caption-only comments came out generic.
-7. **Comments fit the room and are not a quota (updated 1 Dec 2026, decision 0006).** Every post Claude opens gets a comment (updated 2 Dec 2026). It does not open posts where people attack the creator or that are mainly about a child. On faith, politics, grief and sad posts: one plain line of warmth, and no joke.
+7. **Comments fit the room, and every opened post gets one (decision 0006, updated 2 Dec 2026).** The only exceptions are posts where people attack the creator and posts mainly about a child: a like at most. On faith, politics, grief and sad posts: one plain line of warmth, and no joke.
 8. **Never repeat a comment.** No generic openers (Love this, Great, Nice), no repeated wording across a prospect's posts, and every comment is logged.
 9. **One real detail goes in the DM.** From their bio link (a Linktree, a form or a landing page) or their posts. Never "I reviewed your link". The link is now read first and summed up in a one line funnel note.
 10. **Check the chat before the first DM.** If our name or link is already in it, do not send.

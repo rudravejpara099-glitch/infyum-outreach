@@ -4,7 +4,7 @@ Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run ki
 
 ## 2026-12-02.1
 
-Comments (4.3): every post Claude opens gets a comment (owner, 2 Dec 2026: every post is worth commenting). Replaces 'no comment is better than a weak one': ads and tips posts are commented on through their opinion, words or style; posts where people attack the creator or mainly about a child are not opened; sensitive posts get one plain line of warmth. Links now point to the copy repo infyum-outreach-2026-12-02-updated-comments. Sunil approved the comments on 2026-12-02.
+Comments (4.3): every post Claude opens gets a comment (owner, 2 Dec 2026: every post is worth commenting). Replaces 'no comment is better than a weak one': ads and tips posts are commented on through their opinion, words or style. Only two exceptions get a like at most: posts where people attack the creator, and posts mainly about a child. Sensitive posts get one plain line of warmth. Links now point to the copy repo infyum-outreach-2026-12-02-updated-comments. Sunil approved the comments on 2026-12-02.
 
 ## 2026-12-01.1
 
