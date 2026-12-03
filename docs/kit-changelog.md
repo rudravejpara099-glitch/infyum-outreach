@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.1
+
+Industries, warm-up, hours and sessions (decision 0007): any business in credit, tax, funding, real estate or wellness/fitness; INFYUM skip list by exact username; a random 4 to 10 posts per prospect, each liked and commented on as it is opened, and every story frame; skip no or negligible engagement and profiles with 10 posts or fewer; Instagram actions only 9:00 to 23:00 US Eastern; exactly N profiles in 2 to 5 random sessions; never ask before a comment or DM; score and brief written at qualify.
+
 ## 2026-12-02.1
 
 Comments (4.3): every post Claude opens gets a comment (owner, 2 Dec 2026: every post is worth commenting). Replaces 'no comment is better than a weak one': ads and tips posts are commented on through their opinion, words or style. Only two exceptions get a like at most: posts where people attack the creator, and posts mainly about a child. Sensitive posts get one plain line of warmth. Links now point to the copy repo infyum-outreach-2026-12-02-updated-comments. Sunil approved the comments on 2026-12-02.
