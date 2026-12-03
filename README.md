@@ -21,9 +21,9 @@ Nothing to install. No files to download. No account to create with us, and no p
 
 ```
 Set me up with the INFYUM Instagram outreach kit (Phase 1). The full repo is
-https://github.com/rudravejpara099-glitch/infyum-outreach
+https://github.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments
 Get it onto this computer if you can (git clone), otherwise read its files from the web. Begin with CLAUDE.md, then read
-https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach/main/phase1/GUIDE-FOR-CLAUDE.md
+https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md
 completely and follow it exactly. I am a user, not a developer: ignore app/, lib/, worker/, extension/ and docs/ (a paused older app), and do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me for anything unexpected.
 ```
 
@@ -47,7 +47,7 @@ It is a few minutes the first time. **Claude starts with a short client intervie
 | You say | Claude does |
 |---|---|
 | **"Find 10 prospects"** | Searches, checks each one against your rules, shows a short list with a reason for each |
-| **"Start" / "Do 7 profiles"** | Finds prospects, checks them itself, and warms each one up without asking: follows them, then likes and comments on a random handful of their recent posts (some skipped, any order), and sometimes reacts to a story. Comments are in a voice that fits the person and the post. Then it writes their first message and sends it. That person is then **yours**: Claude never touches them again. |
+| **"Start" / "Do 7 profiles"** | Finds prospects, checks them itself, and warms each one up without asking: follows them, then likes and comments on a random handful of their recent posts (some skipped, any order), and sometimes reacts to a story. Comments are simple, true to the post and match how people talk there. If nothing fits, it leaves none. Then it writes their first message and sends it. That person is then **yours**: Claude never touches them again. |
 | **"Schedule"** | Creates a daily schedule in Claude's scheduled tasks. It runs the same loop on its own: finds, warms up and messages new prospects. |
 | **"Status"** / **"Stop"** | Shows today's counts and where everyone stands (Found, Qualified, Engaged, DM sent) / stops immediately |
 
@@ -57,13 +57,16 @@ It is a few minutes the first time. **Claude starts with a short client intervie
 
 Claude follows the rules we learned by running 17 real prospects by hand:
 
-- **Who it picks:** public accounts, 1,000 to 70,000 followers (accounts with 10,000 to 30,000 come first on your list, because they answer more; you can widen the limit to 150,000), posting in the last 14 days, coaches, consultants, mentors and strategists selling programs online, based in the US. Never agencies, big brands, competitors, private accounts, or anyone you've told it to skip.
+- **Who it picks:** public accounts, 1,000 to 70,000 followers (accounts with 10,000 to 30,000 come first on your list, because they answer more; you can widen the limit to 150,000), posting in the last 14 days with more than 10 posts in total, any kind of business in credit, tax, funding, real estate or wellness/fitness that sells a service, based in the US. Never agencies, big brands, competitors, private accounts, or anyone you've told it to skip.
 - **Who it skips:** anyone whose DMs are closed, anyone connected to your team, anyone already messaged by you or a teammate.
-- **Warm-up:** like a person browsing, not a script. Claude follows, then likes and comments on a random few of their recent posts (skipping many, in any order), and sometimes reacts to a story. Comments are written in a voice that fits the person and the post, with humour when it fits, never generic, never repeated, in the prospect's language. It never types a coach's comment-to-DM keyword and never replies to a story with text.
+- **Warm-up:** like a person browsing, not a script. Claude follows, then opens a random 4 to 10 of their posts or reels from the last 30 days (in any order, no hunting for the best one), likes and comments on each, and reacts to every story frame. Comments start from one real thing in the post, match how people talk there (less polished in a casual room), and are never generic, repeated or made up. They use the prospect's language. Every post it opens gets a comment. It never types a coach's comment-to-DM keyword and never replies to a story with text.
 - **First message:** written fresh for every person, in a voice that fits them. No template and no fixed shape: one to three messages in whatever order and length fits. Claude reads their profile and bio link, then opens from something genuine it likes about them or a real pain point it can see, says who you are, and usually ends with a question that fits their business. It learns from past messages and replies in the team Sheet without copying them. Friendly and non-pushy, no invented results or numbers, no guessed names, no links except the ones you set. A free sample design is offered only if you turn that on (off by default).
 - **Aim:** 35 first messages a day per person. It is a target, not a cap.
 - **Who it skips, also:** anyone with INFYUM in their followers or following.
-- **Pace:** no daily caps and no long waits. Claude decides its own pauses, breaks and number of actions like a real person would, and varies them. It only pauses a short, human moment between finishing a warm-up and sending the first message.
+- **Hours:** Instagram actions only between 9 am and 11 pm US Eastern (6 am to 8 pm Pacific), so it is daytime in every mainland US time zone.
+- **How many:** exactly the number of profiles you ask for, split into 2 to 5 sessions of random size at random times.
+- **No asking:** Claude never asks before posting a comment or sending a first message.
+- **Pace:** no daily caps. Claude decides its own pauses, breaks and number of actions like a real person would, and varies them. It only pauses a short, human moment between finishing a warm-up and sending the first message.
 - **Warnings:** Instagram blocks and warnings are logged and worked around; Claude does not stop for them. It only stops if it is signed out or Instagram asks you to verify your identity.
 
 It's all written out in [`phase1/GUIDE-FOR-CLAUDE.md`](phase1/GUIDE-FOR-CLAUDE.md), the file your Claude reads. You never have to.

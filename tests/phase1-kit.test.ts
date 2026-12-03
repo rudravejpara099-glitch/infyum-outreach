@@ -11,7 +11,7 @@ const root = process.cwd();
 const read = (p: string) => readFileSync(path.join(root, p), "utf8");
 
 const GUIDE_PATH = "phase1/GUIDE-FOR-CLAUDE.md";
-const RAW_URL = "https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach/main/phase1/GUIDE-FOR-CLAUDE.md";
+const RAW_URL = "https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md";
 const STAGES = ["Found", "Qualified", "Engaged", "DM sent", "Skipped"];
 
 const guide = read(GUIDE_PATH);
@@ -88,7 +88,7 @@ describe("kit names and values", () => {
     for (const [name, text] of [["guide", guide], ["README", readme]]) {
       expect(text, `${name} names a non-US market`).not.toMatch(/\b(UK|United Kingdom|Canada|Australia)\b|English-speaking markets/);
     }
-    expect(guide).toContain("We only message US-based coaches and consultants.");
+    expect(guide).toContain("We only message US-based businesses in credit, tax, funding, real estate and wellness/fitness");
   });
 
   it("the daily aim is 35 everywhere it is stated", () => {
@@ -98,7 +98,8 @@ describe("kit names and values", () => {
   });
 
   it("does not mention retired things", () => {
-    expect(guide).not.toMatch(/Dhrumit|HANDOFF|COLLAB|\bslab/i);
+    // i_am_dhrumitkumbhani is a real account on the INFYUM skip list, not a retired reference.
+    expect(guide.replace(/i_am_dhrumitkumbhani/g, "")).not.toMatch(/Dhrumit|HANDOFF|COLLAB|\bslab/i);
   });
 });
 
