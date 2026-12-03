@@ -43,7 +43,7 @@ These are the rules the checklist did not have before.
 | Followers | Hard range 1,000 to 70,000 (the floor was 2,000 until 2026-11-27; the owner lowered it after the search test showed it adds about 3 usable prospects per 100 results). Preferred 10,000 to 30,000, contacted first. Optional wider band up to 150,000 (setting; on for the INFYUM team since 2026-11-27, after a search test showed it adds about 1.5 usable prospects per 100 results) | Plan; preferred band and wider band from the team's outreach guide |
 | Recent activity | At least 1 post in the last 14 days (loosened from 2 on 2026-11-27 after the search test) | Plan; applied only when the data is known |
 | Engagement | Off by default, editable | Plan; needs real data first |
-| Niche | Coaches and consultants selling programs online, matched by bio keywords | Plan |
+| Niche | Any business in credit, tax, funding, real estate or wellness/fitness (updated 3 Dec 2026, decision 0007) | Plan |
 | Fit | Funnel, lead capture or booking gap; can pay $750 or more | Plan, scored 0 to 100 by the writer |
 | Fit score gate | Off by default, editable | Built in Phase 2 |
 | Exclusions | Private accounts, agencies and competitors, large brands, do-not-contact list, anyone already in the lead list | Plan, plus rules 1 to 3 above |
@@ -61,7 +61,7 @@ Open points:
 
 The earlier fixed sequence (follow, pinned post, story, newest 5 posts), the 3 to 8 word comment rule and the three-message first DM with worked examples and a hook formula are retired. They produced a recognisable pattern. The Phase 1 guide (`phase1/GUIDE-FOR-CLAUDE.md`, sections 4.3 and 4.4) describes goals and hard limits only; Claude chooses everything else per person, and nothing is shown to the user for approval except the prospect shortlist.
 
-**Warm-up.** Claude looks at the profile like a person, then decides freshly: whether and when to follow; which posts to touch (random picks from roughly the newest 12, any order, many skipped, the pinned post optional); every post it opens gets a comment, with or without a like; the story sometimes (like, emoji or poll vote, never a text reply); uneven pauses; the number of actions varies from visit to visit and day to day, and a visit may be split across the day. Daily limits per action type still apply; if room is short it does less, never more.
+**Warm-up.** Claude looks at the profile like a person, then decides freshly: whether and when to follow; how many posts (a random 4 to 10 from the last 30 days, any order, no hunting for the best one; updated 3 Dec 2026, decision 0007); every post it opens gets a like and a comment; every story frame gets a reaction (like, emoji or poll vote, never a text reply); uneven pauses; the number of actions varies from visit to visit and day to day, and a visit may be split across the day. Daily limits per action type still apply; if room is short it does less, never more.
 
 **Comments (rewritten 1 Dec 2026, decision 0006).** The rules are in section 4.3 of the guide: one real thing from the post, one simple true line, matched to how people talk there. Claude posts comments without asking and logs the exact text in the Activity Log first.
 

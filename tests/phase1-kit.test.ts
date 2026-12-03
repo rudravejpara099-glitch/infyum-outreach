@@ -88,7 +88,7 @@ describe("kit names and values", () => {
     for (const [name, text] of [["guide", guide], ["README", readme]]) {
       expect(text, `${name} names a non-US market`).not.toMatch(/\b(UK|United Kingdom|Canada|Australia)\b|English-speaking markets/);
     }
-    expect(guide).toContain("We only message US-based coaches and consultants.");
+    expect(guide).toContain("We only message US-based businesses in credit, tax, funding, real estate and wellness/fitness");
   });
 
   it("the daily aim is 35 everywhere it is stated", () => {
@@ -98,7 +98,8 @@ describe("kit names and values", () => {
   });
 
   it("does not mention retired things", () => {
-    expect(guide).not.toMatch(/Dhrumit|HANDOFF|COLLAB|\bslab/i);
+    // i_am_dhrumitkumbhani is a real account on the INFYUM skip list, not a retired reference.
+    expect(guide.replace(/i_am_dhrumitkumbhani/g, "")).not.toMatch(/Dhrumit|HANDOFF|COLLAB|\bslab/i);
   });
 });
 
